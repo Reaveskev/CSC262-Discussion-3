@@ -7,7 +7,7 @@ public class Main {
     public static void main(String[] args) {
 
         // Arrays are fixed in size and must be declared with a specific length.
-        int[] numbersArray = new int[3]; // This array can only hold 5 integers
+        int[] numbersArray = new int[5]; // This array can only hold 5 integers
         numbersArray[0] = 10;
         numbersArray[1] = 20;
         numbersArray[2] = 30;
